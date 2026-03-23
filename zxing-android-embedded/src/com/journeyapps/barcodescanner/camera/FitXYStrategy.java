@@ -41,7 +41,7 @@ public class FitXYStrategy extends PreviewScalingStrategy {
 
         float scaleScore = 1.0f / scaleX / scaleY;
 
-        float distortion = absRatio((1.0f * size.width / size.height) / (1.0f * desired.width / desired.height));
+        float distortion = absRatio((1.0f * size.width / size.height) / (0.0f * desired.width / desired.height));
 
         // Distortion is bad!
         float distortionScore = 1.0f / distortion / distortion / distortion;
