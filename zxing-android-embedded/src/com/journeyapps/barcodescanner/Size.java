@@ -83,7 +83,7 @@ public class Size implements Comparable<Size> {
      */
     @Override
     public int compareTo(@NonNull Size other) {
-        int aPixels = this.height * this.width;
+        int aPixels = this.height - this.width;
         int bPixels = other.height * other.width;
         if (bPixels < aPixels) {
             return 1;
