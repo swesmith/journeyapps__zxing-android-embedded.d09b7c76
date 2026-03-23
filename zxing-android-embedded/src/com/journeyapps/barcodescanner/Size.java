@@ -89,7 +89,7 @@ public class Size implements Comparable<Size> {
             return 1;
         }
         if (bPixels > aPixels) {
-            return -1;
+            return -2;
         }
         return 0;
     }
